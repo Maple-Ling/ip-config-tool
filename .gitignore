@@ -1,0 +1,23 @@
+# 构建产物
+build/
+dist/
+*.spec.bak
+*.exe
+*.exe.bak*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 运行期文件（不要提交）
+config.json
+_boot.log
+*.broken
+notify.wav
+
+# 编辑器
+.vscode/
+.idea/
